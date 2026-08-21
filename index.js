@@ -30,4 +30,5 @@ hexo.extend.filter.register('before_post_render', async function (data) {
     else if (translate_way == 'baidu_no_appid') {
         let return_data = await util.baidu_translation_no_appid(data, 'zh', 'en');
     }
+    return data;
 }, 5);
